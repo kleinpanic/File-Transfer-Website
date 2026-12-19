@@ -1,5 +1,7 @@
 # iPhone-Linux Transfer Service
 
+[![CI](https://github.com/kleinpanic/File-Transfer-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/kleinpanic/File-Transfer-Website/actions/workflows/ci.yml)
+
 A web-based application for transferring files and links between iPhone and Linux devices with a secure and user-friendly interface.
 
 ## Features
@@ -168,7 +170,7 @@ Contributions are welcome! Please follow these steps to contribute:
 
 ## License
 
-This project is licensed under the MIT License. Do whatever the fuck you want with it. 
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for the full text.
 
 ---
 
